@@ -1,3 +1,4 @@
+# Hendrix Kernel
 
 - [x] Rust setup
 - [ ] Testing support
@@ -13,3 +14,8 @@
   - [ ] I/O
   - [ ] Memory calls
  - [ ] IPC
+
+# Userspace
+
+- [ ] Shell
+- [ ] Init system
