@@ -15,6 +15,11 @@
   - [ ] Memory calls
  - [ ] IPC
 
+# OS userspace services 
+
+- [ ] Storage
+- [ ] Network stack
+
 # Userspace
 
 - [ ] Shell
