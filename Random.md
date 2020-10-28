@@ -1,6 +1,6 @@
 # Ideas
 
-* **purple haze** (or just **haze** for short) - userland to inspect the kernel objects using IPC
+* **purple haze** (or just **haze** for short) - userland tool to inspect kernel objects using IPC
 
 # IPC syscalls
 
