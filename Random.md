@@ -4,8 +4,9 @@
 
 # IPC syscalls
 
-* register [protocol] [service_id]: register a server as the handler for a given protocol
+* register [protocol]#[identifier]: register a server as the handler for a given protocol
   * open question -> do we need multiple services for the same protocol?
-* connect [protocol] -> `connect storage`, `connect hendrix`: returns a channel to communicate with the service
+* list [protocol]: list all the possible services for a given protocol
+* connect [protocol]#[identifier] -> `connect storage#rootfs`, `connect kernel#hendrix`: returns a channel to communicate with the service
 * close [channel]
 * send [channel] [msg]
